@@ -1,0 +1,159 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  background-color: #e2f4f4;
+}
+
+.container {
+  max-width: 400px;
+  background-color: white;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.container h2 {
+  text-align: center;
+}
+
+.expense-item{
+  border: 1px solid rgb(214, 213, 213);
+  border-radius: 10px;
+  padding: 5px 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.expense-item.negative{
+  border-right: 5px solid red;
+}
+
+.expense-item.positive{
+  border-right: 5px solid rgb(98, 215, 98);
+}
+
+.expense-item.negative .amount{
+  color: red;
+}
+
+.expense-item.positive .amount{
+  color:rgb(98, 215, 98);
+}
+
+.expense-form{
+  border: 1px solid rgb(221, 219, 219);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.expense-form h4{
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.expense-form input{
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+.expense-form button{
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #cd56f8;
+  color: white;
+}
+
+.history {
+  margin-bottom: 15px;
+
+}
+
+.transaction{
+  padding: 10px;
+}
+
+.balance-container{
+  padding: 10px;
+  background-color: #cd56f8;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.currency-item{
+  padding: 10px;
+  background-color:#de85fe;
+  width: 30%;
+  box-sizing: border-box;
+  color: white;
+  border-radius: 5px;
+}
+ 
+.currency-item .title{
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: bolder;
+  letter-spacing: 1px;
+  text-align: center;
+
+}
+.currency-item .amount{
+  text-align: center;
+  font-weight: bold;
+}
+
+.amount.green{
+  color: rgb(116, 234, 116);
+}
+
+.amount.red{
+  color: red;
+}
+
+.expense-item{
+  position:relative;
+}
+.btn-container{
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(255, 250, 250, 0.587);
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  opacity: 0;
+  border-radius: 5px;
+}
+
+.expense-item:hover .btn-container{
+  opacity: 1;
+}
+
+.delete-btn{
+  background-color: #f85656;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.edit-btn{
+  border: none;
+  padding: 10px;
+  background-color: rgb(227, 227, 239);
+  border-radius: 5px;
+  }
